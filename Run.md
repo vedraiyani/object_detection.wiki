@@ -1,0 +1,3 @@
+```sh
+$ python MyModel.py
+```

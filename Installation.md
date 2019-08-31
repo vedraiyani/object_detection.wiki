@@ -1,0 +1,2 @@
+- clone https://github.com/tensorflow/models and install it using the steps mentioned in the wiki
+- copy MyModule.py file into research/object_detection
